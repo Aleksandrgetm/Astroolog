@@ -106,7 +106,7 @@ func TestAssetCacheControl(t *testing.T) {
 		{"/assets/app.js", "", "CURRENT", 200},
 		{"/assets/app-123.js", "", "CURRENT", 200},
 		{"/assets/app-123456789.js", "", "CURRENT", 200},
-		{"/assets/font-B7mPwVP_.woff2", "", "CURRENT", 200},
+		{"/assets/font-B7mPwVP_.woff2", immutableAssetCache, "CURRENT", 200},
 		{"/assets/image-Dqm2K3Jx.png", "", "CURRENT", 200},
 		{"/", "no-cache", "HOME", 200},
 		{"/admin/login", "no-store", "ADMIN", 200},
@@ -115,7 +115,7 @@ func TestAssetCacheControl(t *testing.T) {
 		{"/assets/missing-Ab12_cdE.js", "", "404 page not found", 404},
 		{"/robots.txt", "", "UNCHANGED", 200},
 		{"/sitemap.xml", "", "UNCHANGED", 200},
-		{"/images/photo.webp", "", "UNCHANGED", 200},
+		{"/images/photo.webp", imageCache, "UNCHANGED", 200},
 		{"/fonts/site.woff2", "", "UNCHANGED", 200},
 	} {
 		t.Run(tc.path, func(t *testing.T) {

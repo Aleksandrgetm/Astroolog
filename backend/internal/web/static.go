@@ -15,11 +15,14 @@ import (
 	"strings"
 )
 
-// Vite emits JS/CSS as <name>-<8-character base64url content hash>.<ext>.
-// Keep ordinary files, images and fonts on their existing cache policy.
-var hashedAssetName = regexp.MustCompile(`^/assets/[^/]+-[A-Za-z0-9_-]{8}\.(js|css)$`)
+// Vite emits JS/CSS/fonts as <name>-<8-character base64url content hash>.<ext>.
+// Unhashed files keep their own policy.
+var hashedAssetName = regexp.MustCompile(`^/assets/[^/]+-[A-Za-z0-9_-]{8}\.(js|css|woff2)$`)
 
 const immutableAssetCache = "public, max-age=31536000, immutable"
+
+// Bundled images have stable names, so a replacement must become visible within a week.
+const imageCache = "public, max-age=604800"
 
 type Manifest struct {
 	Site  string   `json:"site"`
@@ -145,6 +148,8 @@ func Register(r *gin.Engine, directory string, db *gorm.DB) error {
 			if info, e := os.Stat(clean); e == nil && !info.IsDir() {
 				if hashedAssetName.MatchString(p) {
 					c.Header("Cache-Control", immutableAssetCache)
+				} else if strings.HasPrefix(p, "/images/") {
+					c.Header("Cache-Control", imageCache)
 				}
 				c.File(clean)
 				return

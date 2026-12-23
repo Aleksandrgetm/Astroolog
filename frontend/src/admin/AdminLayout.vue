@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { VLayout, VNavigationDrawer, VMain, VList, VListItem } from 'vuetify/components'
+import 'vuetify/styles/utilities'
 import './admin.css'
 import {ref,computed} from 'vue'
 import {useRoute,useRouter} from 'vue-router'

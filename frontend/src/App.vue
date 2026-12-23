@@ -1,7 +1,8 @@
 <script setup lang="ts">
 import { basePath } from './i18n/urls'
 import { useRoute } from 'vue-router'
-import AdminLayout from './admin/AdminLayout.vue'
+import { defineAsyncComponent } from 'vue'
+const AdminLayout = defineAsyncComponent(() => import('./admin/AdminLayout.vue'))
 const route = useRoute()
 import SiteLayout from './layouts/SiteLayout.vue'
 
@@ -18,7 +19,7 @@ function disableLeavingPage(element: Element) {
     <SiteLayout v-else>
       <div class="page-stage">
         <RouterView v-slot="{ Component, route }">
-          <Transition name="page" appear @before-leave="disableLeavingPage">
+          <Transition name="page" @before-leave="disableLeavingPage">
             <!-- A single element also supports pages with multiple root nodes. -->
             <div v-if="Component" :key="basePath(route.path)" class="page-content">
               <component :is="Component" />

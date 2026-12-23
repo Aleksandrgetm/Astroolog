@@ -15,7 +15,7 @@ export async function loadContent(){
    for(const section of content.sections){const ru=translation(section,'ru').fields||{},local=translation(section,lang).fields||{};for(const key of new Set([...Object.keys(ru),...Object.keys(local)]))assign(messages,key,local[key]||ru[key]||'')}
    for(const page of content.pages){assign(messages,`seo.${page.key}Title`,translated(page,'meta_title',lang));assign(messages,`seo.${page.key}Description`,translated(page,'meta_description',lang))}
    for(const d of content.directions){const tr=translation(d,lang);const key=d.content_key||d.slug;for(const [field,mapped]of Object.entries({title:'title',eyebrow:'eyebrow',lead:'lead',context:'context',format_note:'formatNote',seo_title:'seoTitle',seo_description:'seoDescription',alt:'imageAlt'}))assign(messages,`directions.${key}.${mapped}`,tr[field]||translation(d,'ru')[field]||'')}
-   if(content.settings.expert_name){assign(messages,'siteLayout.expertName',content.settings.expert_name);assign(messages,'siteLayout.expertNameUppercase',content.settings.expert_name.toUpperCase())}
+   if(lang==='ru'&&content.settings.expert_name){assign(messages,'siteLayout.expertName',content.settings.expert_name);assign(messages,'siteLayout.expertNameUppercase',content.settings.expert_name.toUpperCase())}
    if(content.settings['professional_title_'+lang])assign(messages,'siteLayout.numerologistCoach',content.settings['professional_title_'+lang])
    i18n.global.mergeLocaleMessage(lang,messages)
   }
@@ -25,4 +25,6 @@ export function sectionImage(key:string,fallback:string){return content.sections
 const destinations:Record<string,string>={booking:'/contacts?booking=1',question:'/contacts',services:'/services',reviews:'/reviews',about:'/about'}
 export function ctaDestination(key:string,which='primary_destination',fallback='booking'){return destinations[content.sections.find(s=>s.section_key===key)?.settings?.[which]||fallback]||destinations[fallback]!}
 
-export function imageSrcset(path:string){const variants=content.media_variants[path];return variants?Object.entries(variants).map(([width,url])=>`${url} ${width}w`).join(', '):undefined}
+// Bundled images that have no generated variants in the media library.
+const bundledVariants:Record<string,Record<string,string>>=Object.fromEntries(([['journal',[480,800,1200],1400],['relationships',[480,720],900],['child',[480,720],900]] as [string,number[],number][]).map(([name,widths,full])=>[`/images/${name}-placeholder.webp`,{...Object.fromEntries(widths.map(w=>[w,`/images/optimized/${name}-${w}.webp`])),[full]:`/images/${name}-placeholder.webp`}]))
+export function imageSrcset(path:string){const saved=content.media_variants[path],variants=saved&&Object.keys(saved).length?saved:bundledVariants[path];return variants?Object.entries(variants).map(([width,url])=>`${url} ${width}w`).join(', '):undefined}
