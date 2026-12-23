@@ -84,7 +84,11 @@ npm run build
 
 ## SEO
 
-Единый `src/i18n/seo.ts`: self canonical без query/hash, reciprocal ru/lv/en/x-default (RU), html lang, локализованные title/description, OG + Twitter, абсолютные URL изображений. Person только Home/About, BreadcrumbList только у видимых breadcrumbs услуг. Нет fake address/awards/ratings. Privacy и неизвестные страницы — `noindex, follow`.
+Единый `src/i18n/seo.ts`: self canonical без query/hash, reciprocal ru/lv/en/x-default (RU), html lang, локализованные title/description, OG + Twitter, абсолютные URL изображений. JSON-LD: WebSite + Person на Home, ProfilePage на About, Service с ценами из каталога на страницах услуг, BreadcrumbList у видимых breadcrumbs. Нет fake address/awards/ratings. Privacy и неизвестные страницы — `noindex, follow`.
+
+Title/description страниц и направлений редактируются в админке. Для услуг они заданы по slug в `src/i18n/serviceSeo.ts`: при смене смысла услуги (например, если знакомство перестанет быть бесплатным) обновите этот файл и описание главной. `expert_name` из настроек действует только на RU; имя для LV/EN хранится в переводах секции `home.hero`.
+
+Миграция `seo-copy-20261224-v1` один раз заменяет исходные SEO-тексты (изменённые в админке не трогает) и кириллическое имя в LV/EN. После неё нужна публикация/новая сборка.
 
 `dist/sitemap.xml` генерируется из активных API services и реальных routes, содержит языковые alternates; исключает privacy, API, 404, growth-point, query duplicates. Fake lastmod нет. `dist/robots.txt` разрешает публичные ресурсы и указывает sitemap. Robots.txt не защищает будущую админку: ей нужны auth, права и noindex.
 
@@ -96,7 +100,7 @@ Hero и сертификаты используют WebP; оригиналы с�
 
 ## Privacy и ручные данные
 
-Публичный текст описывает действующие формы и URL-язык без developer-заглушки. В source оставлен TODO: юридическое имя/registration/controller contacts, сроки хранения, основания и получатели обработки должны быть подтверждены владельцем перед production. Неизвестные сведения не выдуманы. Текущие подтверждённые контакты: +371 29 580 232, jelenabobrovska@gmail.com; имя/бренд не переводятся.
+Публичный текст описывает действующие формы и URL-язык без developer-заглушки. В source оставлен TODO: юридическое имя/registration/controller contacts, сроки хранения, основания и получатели обработки должны быть подтверждены владельцем перед production. Неизвестные сведения не выдуманы. Текущие подтверждённые контакты: +371 29 580 232, jelenabobrovska@gmail.com; имя на RU — «Елена Захарова», на LV/EN — «Jelena Zaharova».
 
 ## Проверки
 
@@ -226,3 +230,9 @@ Consent is managed by `frontend/src/legal/useCookieConsent.ts` and `consent.ts`.
 Client confirmation still needed before production: enquiry retention period; business registration details if applicable; production domain; hosting and email providers; intended payment provider; international-transfer arrangements. The implementation does not assert the DOCX's example 12-month retention period. Google Fonts is currently requested externally; WhatsApp/Telegram are opened by user action. The booking form records an enquiry and does not collect payment or record acceptance of Terms/early performance before expiry of a withdrawal period; agree that paid-order flow with the client before adding a separate acceptance step.
 
 Validation: `npm run test:consent`, `npm run test:legal` (isolated local server), existing frontend tests, production build/prerender, and backend tests/vet. Browser integration tests must use an isolated database, never the client's working data.
+
+## Скорость загрузки
+
+- Шрифты лежат на сайте (`frontend/src/fonts.css`), иконки — встроенный SVG. Новую иконку сначала добавьте в `frontend/src/plugins/icons.ts`, иначе она не отобразится.
+- `scripts/optimize-head.mjs` встраивает CSS в готовые страницы, предзагружает главное фото и шрифты. Приложение запускается после показа страницы или при первом касании; на странице контактов — сразу, из-за формы.
+- Файлы `/images/` кешируются на неделю, файлы `/assets/` с хешем — на год.

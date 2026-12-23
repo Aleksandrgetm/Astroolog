@@ -24,11 +24,11 @@ const { t } = useI18n()
 
     <div class="container home-hero__inner">
       <div class="home-hero__copy">
-        <span class="eyebrow home-hero__eyebrow">
-          <span class="home-hero__star" aria-hidden="true">✧</span>
-          {{ t('home.numerologySupportiveCoaching') }}
-        </span>
         <h1 id="hero-title">
+          <span class="eyebrow home-hero__eyebrow">
+            <span class="home-hero__star" aria-hidden="true">✧</span>
+            {{ t('home.numerologySupportiveCoaching') }}
+          </span>
           {{ t('home.understandYourself') }}<br />
           {{ t('home.discoverYourStrength') }}<br />
           <em>{{ t('home.findYourOwnPath') }}</em>

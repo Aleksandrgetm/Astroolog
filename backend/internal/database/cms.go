@@ -149,7 +149,10 @@ func Migrate(db *gorm.DB) error {
 	if e := migrateCMSMedia(db); e != nil {
 		return e
 	}
-	return migrateLegal(db)
+	if e := migrateLegal(db); e != nil {
+		return e
+	}
+	return migrateSEO(db)
 }
 
 //go:embed cms_media_seed.json

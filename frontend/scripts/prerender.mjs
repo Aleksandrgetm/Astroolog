@@ -1,8 +1,9 @@
 import { chromium } from 'playwright'
 import { createServer } from 'node:http'
 import { readFile, writeFile, mkdir, stat } from 'node:fs/promises'
-import { resolve, dirname, extname } from 'node:path'
+import { resolve, dirname, extname, sep } from 'node:path'
 import { loadEnv } from 'vite'
+import { optimizeHead } from './optimize-head.mjs'
 const mode=process.env.BUILD_MODE || 'production'
 const env={...loadEnv(mode,process.cwd(),''),...process.env}
 const site=env.VITE_SITE_URL?.replace(/\/$/,'')
@@ -16,7 +17,7 @@ if(services.some(s=>!s.is_active || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(s.slug) |
 const root=resolve(env.SITE_BUILD_DIR||'dist'),template=await readFile(resolve(root,'index.html'))
 await writeFile(resolve(root,'admin.html'),template)
 const types={'.js':'text/javascript','.css':'text/css','.webp':'image/webp','.png':'image/png','.svg':'image/svg+xml','.woff2':'font/woff2'}
-const server=createServer(async(req,res)=>{try{const path=new URL(req.url,'http://localhost').pathname;const file=resolve(root,'.'+decodeURIComponent(path));if(!file.startsWith(root+'/')){res.end(template);return}if((await stat(file).catch(()=>null))?.isFile()){res.setHeader('Content-Type',types[extname(file)]||'application/octet-stream');res.end(await readFile(file))}else{res.setHeader('Content-Type','text/html');res.end(template)}}catch{res.writeHead(500).end()}})
+const server=createServer(async(req,res)=>{try{const path=new URL(req.url,'http://localhost').pathname;const file=resolve(root,'.'+decodeURIComponent(path));if(!file.startsWith(root+sep)){res.end(template);return}if((await stat(file).catch(()=>null))?.isFile()){res.setHeader('Content-Type',types[extname(file)]||'application/octet-stream');res.end(await readFile(file))}else{res.setHeader('Content-Type','text/html');res.end(template)}}catch{res.writeHead(500).end()}})
 await new Promise(r=>server.listen(0,'127.0.0.1',r))
 const address=`http://127.0.0.1:${server.address().port}`
 const languages=['ru','lv','en'],localized=(p,l)=>l==='ru'?p:`/${l}${p}`
@@ -35,6 +36,8 @@ try{
   await page.evaluate(()=>{document.querySelectorAll('[data-cookie-banner], [data-cookie-settings]').forEach(el=>el.remove());document.querySelectorAll('[inert]').forEach(el=>el.remove());window.scrollTo(0,0)})
   const output=base==='/__404'?localized('/404.html',lang):path.replace(/\/$/,'')+'/index.html'
   const filename=resolve(root,'.'+output);await mkdir(dirname(filename),{recursive:true})
+  // Upright text fonts this page really uses; italics are decorative and load on demand.
+  const fonts = await page.evaluate(() => [...new Set(performance.getEntriesByType('resource').map(r => new URL(r.name).pathname).filter(p => /-normal-[^/]+\.woff2$/.test(p)))])
   const html = await page.locator('html').evaluate(el => el.outerHTML)
 
 const cleanHtml = html.replace(
@@ -42,7 +45,7 @@ const cleanHtml = html.replace(
   ''
 )
 
-await writeFile(filename, '<!doctype html>\n' + cleanHtml)
+await writeFile(filename, '<!doctype html>\n' + await optimizeHead(cleanHtml, { root, template: template.toString(), fonts }))
   if(base!=='/__404')paths.push(path)
  }}
  await writeFile(resolve(root,'routes.json'),JSON.stringify({site,paths,services:services.map(s=>s.slug)},null,2))

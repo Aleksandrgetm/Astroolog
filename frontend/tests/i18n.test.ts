@@ -19,11 +19,12 @@ test('Every interface message is present and nonempty in all three languages', (
     for (const [key, value] of Object.entries(flat)) assert.ok(value.trim(), key)
   }
 })
-test('Expert name and monogram are never translated', () => {
+test('LV and EN use the Latin spelling of the expert name', () => {
   for (const messages of [lv, en]) {
-    for (const key of ['expertName', 'expertNameUppercase', 'monogramFirst', 'monogramSecond'] as const) {
-      assert.equal(messages.siteLayout[key], ru.siteLayout[key])
-    }
+    assert.equal(messages.siteLayout.expertName, 'Jelena Zaharova')
+    assert.equal(messages.siteLayout.expertNameUppercase, 'JELENA ZAHAROVA')
+    assert.equal(messages.siteLayout.monogramFirst + messages.siteLayout.monogramSecond, 'JZ')
+    for (const [key, value] of Object.entries(flatten(messages))) if (!key.startsWith('language.')) assert.ok(!/[А-Яа-яЁё]/.test(value), key)
   }
 })
 test('API content uses the chosen language and supports old API responses', () => {

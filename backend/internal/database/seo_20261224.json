@@ -1,0 +1,290 @@
+[
+  {
+    "kind": "page",
+    "key": "home",
+    "language": "ru",
+    "field": "meta_title",
+    "old": "Нумеролог и женский коуч",
+    "new": "Нумеролог онлайн и женский коуч в Латвии"
+  },
+  {
+    "kind": "page",
+    "key": "home",
+    "language": "ru",
+    "field": "meta_description",
+    "old": "Индивидуальные консультации — Елена Захарова. Нумерология и коучинг: ваши сильные стороны, отношения и шаги к изменениям.",
+    "new": "Елена Захарова — нумеролог и женский коуч из Латвии. Нумерологический разбор по дате рождения, коучинг и сопровождение онлайн. Знакомство бесплатно."
+  },
+  {
+    "kind": "page",
+    "key": "home",
+    "language": "lv",
+    "field": "meta_title",
+    "old": "Numeroloģe un sieviešu koučs",
+    "new": "Numeroloģe un sieviešu koučs Latvijā"
+  },
+  {
+    "kind": "page",
+    "key": "home",
+    "language": "lv",
+    "field": "meta_description",
+    "old": "Individuālas konsultācijas — Елена Захарова. Numeroloģija un koučings: tavas stiprās puses, attiecības un soļi pārmaiņu virzienā.",
+    "new": "Jelena Zaharova — numeroloģe un sieviešu koučs Latvijā. Numeroloģiskā analīze pēc dzimšanas datuma un koučings tiešsaistē. Iepazīšanās bez maksas."
+  },
+  {
+    "kind": "page",
+    "key": "home",
+    "language": "en",
+    "field": "meta_title",
+    "old": "Numerologist and women’s coach",
+    "new": "Numerologist and women’s coach in Latvia"
+  },
+  {
+    "kind": "page",
+    "key": "home",
+    "language": "en",
+    "field": "meta_description",
+    "old": "Individual sessions with Елена Захарова. Numerology and coaching to explore your strengths, relationships and next steps.",
+    "new": "Jelena Zaharova is a numerologist and women’s coach in Latvia. Date-of-birth numerology readings and online coaching. The introduction is free."
+  },
+  {
+    "kind": "page",
+    "key": "about",
+    "language": "ru",
+    "field": "meta_title",
+    "old": "Обо мне",
+    "new": "Обо мне: нумеролог и женский коуч"
+  },
+  {
+    "kind": "page",
+    "key": "about",
+    "language": "ru",
+    "field": "meta_description",
+    "old": "Елена Захарова: бережный подход к самопознанию и личным изменениям.",
+    "new": "Елена Захарова — нумеролог и женский коуч. Как проходит работа, обучение и сертификаты: коуч-практик ICTA и цифровая нумерология."
+  },
+  {
+    "kind": "page",
+    "key": "about",
+    "language": "lv",
+    "field": "meta_title",
+    "old": "Par mani",
+    "new": "Par mani: numeroloģe un sieviešu koučs"
+  },
+  {
+    "kind": "page",
+    "key": "about",
+    "language": "lv",
+    "field": "meta_description",
+    "old": "Елена Захарова: saudzīga pieeja sevis izzināšanai un personīgām pārmaiņām.",
+    "new": "Jelena Zaharova — numeroloģe un sieviešu koučs. Pieeja darbam, izglītība un sertifikāti: ICTA koučs praktiķis un ciparu numeroloģija."
+  },
+  {
+    "kind": "page",
+    "key": "about",
+    "language": "en",
+    "field": "meta_title",
+    "old": "About me",
+    "new": "About me: numerologist and women’s coach"
+  },
+  {
+    "kind": "page",
+    "key": "about",
+    "language": "en",
+    "field": "meta_description",
+    "old": "Елена Захарова: a supportive approach to self-discovery and personal change.",
+    "new": "Jelena Zaharova is a numerologist and women’s coach. My approach, training and certificates: ICTA coach practitioner and digital numerology."
+  },
+  {
+    "kind": "page",
+    "key": "services",
+    "language": "ru",
+    "field": "meta_title",
+    "old": "Консультации",
+    "new": "Услуги и цены: нумерология и коучинг"
+  },
+  {
+    "kind": "page",
+    "key": "services",
+    "language": "ru",
+    "field": "meta_description",
+    "old": "Бесплатное знакомство, отдельные и полные нумерологические разборы, коучинговые встречи и сопровождение.",
+    "new": "Нумерологический разбор личности, финансов, отношений или детской матрицы, полный разбор и женский коучинг онлайн. Цены и варианты записи."
+  },
+  {
+    "kind": "page",
+    "key": "services",
+    "language": "lv",
+    "field": "meta_title",
+    "old": "Konsultācijas",
+    "new": "Numeroloģija un koučings: cenas"
+  },
+  {
+    "kind": "page",
+    "key": "services",
+    "language": "lv",
+    "field": "meta_description",
+    "old": "Bezmaksas iepazīšanās, atsevišķas un pilnas numeroloģiskās analīzes, koučinga sarunas un individuāls atbalsts.",
+    "new": "Personības, finanšu, attiecību vai bērna matricas numeroloģiskā analīze, pilna analīze un koučings sievietēm tiešsaistē. Cenas un pieteikšanās."
+  },
+  {
+    "kind": "page",
+    "key": "services",
+    "language": "en",
+    "field": "meta_title",
+    "old": "Sessions",
+    "new": "Numerology and coaching: services and prices"
+  },
+  {
+    "kind": "page",
+    "key": "services",
+    "language": "en",
+    "field": "meta_description",
+    "old": "A free introduction, individual and complete numerology readings, coaching sessions and ongoing support.",
+    "new": "Numerology readings on personality, finances, relationships or a child’s matrix, a full reading and online coaching for women. Prices and booking."
+  },
+  {
+    "kind": "page",
+    "key": "contacts",
+    "language": "ru",
+    "field": "meta_title",
+    "old": "Контакты и запись",
+    "new": "Запись на консультацию нумеролога"
+  },
+  {
+    "kind": "page",
+    "key": "contacts",
+    "language": "ru",
+    "field": "meta_description",
+    "old": "Оставьте заявку на онлайн-консультацию или задайте вопрос.",
+    "new": "Запишитесь на онлайн-консультацию к Елене Захаровой или задайте вопрос: форма на сайте, WhatsApp, телефон и email."
+  },
+  {
+    "kind": "page",
+    "key": "contacts",
+    "language": "lv",
+    "field": "meta_title",
+    "old": "Kontakti un pieteikšanās",
+    "new": "Pieteikšanās numeroloģes konsultācijai"
+  },
+  {
+    "kind": "page",
+    "key": "contacts",
+    "language": "lv",
+    "field": "meta_description",
+    "old": "Piesakies tiešsaistes konsultācijai vai uzdod jautājumu.",
+    "new": "Piesakies Jelenas Zaharovas tiešsaistes konsultācijai vai uzdod jautājumu: veidlapa vietnē, WhatsApp, tālrunis un e-pasts."
+  },
+  {
+    "kind": "page",
+    "key": "contacts",
+    "language": "en",
+    "field": "meta_title",
+    "old": "Contact and booking",
+    "new": "Book a numerology consultation"
+  },
+  {
+    "kind": "page",
+    "key": "contacts",
+    "language": "en",
+    "field": "meta_description",
+    "old": "Request an online session or ask a question.",
+    "new": "Book an online consultation with Jelena Zaharova or ask a question: website form, WhatsApp, phone and email."
+  },
+  {
+    "kind": "direction",
+    "key": "potential",
+    "language": "ru",
+    "field": "seo_title",
+    "old": "Личность и потенциал — нумерологический разбор",
+    "new": "Нумерологический разбор личности"
+  },
+  {
+    "kind": "direction",
+    "key": "potential",
+    "language": "lv",
+    "field": "seo_title",
+    "old": "Personība un potenciāls — numeroloģiskā analīze",
+    "new": "Personības numeroloģiskā analīze"
+  },
+  {
+    "kind": "direction",
+    "key": "potential",
+    "language": "en",
+    "field": "seo_title",
+    "old": "Personality and potential — a numerology reading",
+    "new": "Numerology personality reading"
+  },
+  {
+    "kind": "direction",
+    "key": "purpose-money",
+    "language": "ru",
+    "field": "seo_title",
+    "old": "Предназначение и деньги — реализация и ресурсы",
+    "new": "Нумерология: предназначение и деньги"
+  },
+  {
+    "kind": "direction",
+    "key": "purpose-money",
+    "language": "lv",
+    "field": "seo_title",
+    "old": "Aicinājums un nauda — pašrealizācija un resursi",
+    "new": "Numeroloģija: aicinājums un nauda"
+  },
+  {
+    "kind": "direction",
+    "key": "purpose-money",
+    "language": "en",
+    "field": "seo_title",
+    "old": "Purpose and money — work, fulfilment and resources",
+    "new": "Numerology: purpose and money"
+  },
+  {
+    "kind": "direction",
+    "key": "relationships",
+    "language": "ru",
+    "field": "seo_title",
+    "old": "Разбор отношений — потребности, границы и общение",
+    "new": "Нумерологический разбор отношений"
+  },
+  {
+    "kind": "direction",
+    "key": "relationships",
+    "language": "lv",
+    "field": "seo_title",
+    "old": "Attiecību analīze — vajadzības, robežas un saziņa",
+    "new": "Attiecību numeroloģiskā analīze"
+  },
+  {
+    "kind": "direction",
+    "key": "relationships",
+    "language": "en",
+    "field": "seo_title",
+    "old": "Relationship reading — needs, boundaries and communication",
+    "new": "Numerology relationship reading"
+  },
+  {
+    "kind": "direction",
+    "key": "child-matrix",
+    "language": "ru",
+    "field": "seo_title",
+    "old": "Детская матрица — особенности и поддержка ребёнка",
+    "new": "Детская матрица: разбор для родителей"
+  },
+  {
+    "kind": "direction",
+    "key": "child-matrix",
+    "language": "lv",
+    "field": "seo_title",
+    "old": "Bērna matrica — individualitāte un atbalsts",
+    "new": "Bērna matrica: analīze vecākiem"
+  },
+  {
+    "kind": "direction",
+    "key": "child-matrix",
+    "language": "en",
+    "field": "seo_title",
+    "old": "Child’s matrix — individuality and parental support",
+    "new": "Child’s matrix reading for parents"
+  }
+]

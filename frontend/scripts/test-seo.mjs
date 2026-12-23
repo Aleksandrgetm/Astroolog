@@ -10,7 +10,7 @@ try{
   const html=await readFile('dist'+path.replace(/\/$/,'')+'/index.html','utf8')
   await page.setContent(html)
   assert.equal(await page.locator('h1').count(),1,path)
-  const title=(await page.title()).trim();assert.ok(title,path);assert.ok(!titles.has(title),'Duplicate title: '+path);titles.add(title)
+  const title=(await page.title()).trim();assert.ok(title,path);assert.ok(title.length<=65,`Title ${title.length} chars: ${path}`);assert.ok(!titles.has(title),'Duplicate title: '+path);titles.add(title)
   const description=await page.locator('meta[name="description"]').getAttribute('content');assert.ok(description,path);assert.ok(!descriptions.has(description),'Duplicate description: '+path);descriptions.add(description)
   assert.equal(await page.locator('link[rel="canonical"]').count(),1,path)
   assert.equal(await page.locator('link[rel="canonical"]').getAttribute('href'),manifest.site+path,path)
@@ -25,6 +25,16 @@ try{
    assert.equal(breadcrumbs.itemListElement[2].item,manifest.site+path,path)
    assert.ok(breadcrumbs.itemListElement[1].item.endsWith('/#directions'),path)
    assert.equal(breadcrumbs.itemListElement[2].name,await page.locator('h1').innerText(),path)
+  }
+  if(path.includes('/services/')) {
+   const service=errors.schemas.find(s=>s['@type']==='Service')
+   assert.ok(service?.offers.length,path)
+   assert.ok(service.offers.every(o=>o.priceCurrency==='EUR'&&/^\d+\.\d{2}$/.test(o.price)),path)
+  }
+  if(lang!=='ru') {
+   // The language switcher and the schema.org alternateName legitimately contain Cyrillic.
+   const text=await page.evaluate(()=>[document.title,document.querySelector('meta[name="description"]').content,document.querySelector('header .brand').innerText,document.querySelector('main').innerText,...[...document.images].map(i=>i.alt)].join(' '))
+   assert.ok(!/[А-Яа-яЁё]/.test(text),'Cyrillic text: '+path)
   }
   assert.equal(errors.alt,0,path)
   assert.ok(errors.links.some(h=>h.includes('/services')),path)

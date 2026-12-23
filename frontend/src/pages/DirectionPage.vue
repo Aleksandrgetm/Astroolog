@@ -7,6 +7,7 @@ import { findDirection } from '../data/directions'
 import { useCatalog } from '../stores/catalog'
 import { setPageMeta, setBreadcrumbs } from '../i18n/seo'
 import ServiceOptions from '../components/ServiceOptions.vue'
+import DirectionLinks from '../components/DirectionLinks.vue'
 import FinalCta from '../components/FinalCta.vue'
 import NotFoundPage from './NotFoundPage.vue'
 
@@ -70,6 +71,7 @@ watchEffect(() => {
           <LocaleLink v-if="direction.id === 'purpose-money'" to="/services/full-matrix" class="text-link">{{ t('directions.shared.fullLink') }} <ArrowIcon /></LocaleLink>
         </div>
       </section>
+      <DirectionLinks :current="direction.slug" />
     </article>
     <FinalCta>
       <template #actions>

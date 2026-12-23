@@ -191,14 +191,14 @@
           "language": "lv",
           "fields": {
             "legal.privacy.section2.title": "Kas atbild par jūsu datiem",
-            "legal.privacy.section2.body": "Datu pārzinis: Елена Захарова.\nPašnodarbinātā persona, Latvija.\nKontaktinformācija norādīta zemāk."
+            "legal.privacy.section2.body": "Datu pārzinis: Jelena Zaharova.\nPašnodarbinātā persona, Latvija.\nKontaktinformācija norādīta zemāk."
           }
         },
         {
           "language": "en",
           "fields": {
             "legal.privacy.section2.title": "Who is responsible for your data",
-            "legal.privacy.section2.body": "Data controller: Елена Захарова.\nSelf-employed person (pašnodarbinātā persona), Latvia.\nContact details are provided below."
+            "legal.privacy.section2.body": "Data controller: Jelena Zaharova.\nSelf-employed person (pašnodarbinātā persona), Latvia.\nContact details are provided below."
           }
         }
       ]
@@ -310,21 +310,21 @@
           "language": "ru",
           "fields": {
             "legal.privacy.section5.title": "Кому доступны данные",
-            "legal.privacy.section5.body": "Ваши данные хранятся только у меня в закрытом доступе. Я не продаю их и не передаю третьим лицам.\n\nИсключения: технические сервисы, без которых не работают сайт, оплата и связь с вами. Они обрабатывают данные только для этих целей. Также данные могут быть переданы, если этого требует закон.\n\nСайт использует Google Fonts для загрузки шрифтов. При обращении через WhatsApp или Telegram данные передаются выбранному вами мессенджеру.\n\nНекоторые технические сервисы могут обрабатывать данные за пределами ЕС/ЕЭЗ. В этом случае должна обеспечиваться защита данных на уровне, предусмотренном GDPR, например через стандартные договорные условия ЕС."
+            "legal.privacy.section5.body": "Ваши данные хранятся только у меня в закрытом доступе. Я не продаю их и не передаю третьим лицам.\n\nИсключения: технические сервисы, без которых не работают сайт, оплата и связь с вами. Они обрабатывают данные только для этих целей. Также данные могут быть переданы, если этого требует закон.\n\nПри обращении через WhatsApp или Telegram данные передаются выбранному вами мессенджеру.\n\nНекоторые технические сервисы могут обрабатывать данные за пределами ЕС/ЕЭЗ. В этом случае должна обеспечиваться защита данных на уровне, предусмотренном GDPR, например через стандартные договорные условия ЕС."
           }
         },
         {
           "language": "lv",
           "fields": {
             "legal.privacy.section5.title": "Kam ir pieejami dati",
-            "legal.privacy.section5.body": "Jūsu dati tiek glabāti pie manis ar ierobežotu piekļuvi. Es tos nepārdodu un nenododu trešajām personām.\n\nIzņēmumi ir tehniskie pakalpojumi, kas nepieciešami vietnes darbībai, maksājumiem un saziņai ar jums. Tie apstrādā datus tikai šiem mērķiem. Datus var nodot arī tad, ja to pieprasa likums.\n\nVietne izmanto Google Fonts fontu ielādei. Sazinoties WhatsApp vai Telegram, dati tiek nodoti jūsu izvēlētajam saziņas pakalpojumam.\n\nDaži tehniskie pakalpojumi var apstrādāt datus ārpus ES/EEZ. Šādā gadījumā jānodrošina VDAR prasībām atbilstoša datu aizsardzība, piemēram, izmantojot ES līguma standartklauzulas."
+            "legal.privacy.section5.body": "Jūsu dati tiek glabāti pie manis ar ierobežotu piekļuvi. Es tos nepārdodu un nenododu trešajām personām.\n\nIzņēmumi ir tehniskie pakalpojumi, kas nepieciešami vietnes darbībai, maksājumiem un saziņai ar jums. Tie apstrādā datus tikai šiem mērķiem. Datus var nodot arī tad, ja to pieprasa likums.\n\nSazinoties WhatsApp vai Telegram, dati tiek nodoti jūsu izvēlētajam saziņas pakalpojumam.\n\nDaži tehniskie pakalpojumi var apstrādāt datus ārpus ES/EEZ. Šādā gadījumā jānodrošina VDAR prasībām atbilstoša datu aizsardzība, piemēram, izmantojot ES līguma standartklauzulas."
           }
         },
         {
           "language": "en",
           "fields": {
             "legal.privacy.section5.title": "Who can access your data",
-            "legal.privacy.section5.body": "Your data is held by me with restricted access. I do not sell it or disclose it to third parties.\n\nExceptions are technical services necessary for the website, payment and communication with you. They process data only for these purposes. Data may also be disclosed when required by law.\n\nThe website uses Google Fonts to load fonts. When you contact me through WhatsApp or Telegram, data is transferred to the messenger you choose.\n\nSome technical services may process data outside the EU/EEA. In that case, data must receive the level of protection required by the GDPR, for example through EU standard contractual clauses."
+            "legal.privacy.section5.body": "Your data is held by me with restricted access. I do not sell it or disclose it to third parties.\n\nExceptions are technical services necessary for the website, payment and communication with you. They process data only for these purposes. Data may also be disclosed when required by law.\n\nWhen you contact me through WhatsApp or Telegram, data is transferred to the messenger you choose.\n\nSome technical services may process data outside the EU/EEA. In that case, data must receive the level of protection required by the GDPR, for example through EU standard contractual clauses."
           }
         }
       ]
@@ -737,14 +737,14 @@
           "language": "lv",
           "fields": {
             "legal.terms.section1.title": "Pakalpojumu sniedzēja",
-            "legal.terms.section1.body": "Елена Захарова, numeroloģe un sieviešu koučs.\nPašnodarbinātā persona, Latvija.\nKontaktinformācija norādīta zemāk."
+            "legal.terms.section1.body": "Jelena Zaharova, numeroloģe un sieviešu koučs.\nPašnodarbinātā persona, Latvija.\nKontaktinformācija norādīta zemāk."
           }
         },
         {
           "language": "en",
           "fields": {
             "legal.terms.section1.title": "Service provider",
-            "legal.terms.section1.body": "Елена Захарова, numerologist and women's coach.\nSelf-employed person (pašnodarbinātā persona), Latvia.\nContact details are provided below."
+            "legal.terms.section1.body": "Jelena Zaharova, numerologist and women's coach.\nSelf-employed person (pašnodarbinātā persona), Latvia.\nContact details are provided below."
           }
         }
       ]
@@ -1486,21 +1486,21 @@
           "language": "ru",
           "fields": {
             "legal.cookies.section5.title": "Сторонние сервисы",
-            "legal.cookies.section5.body": "Шрифты загружаются с Google Fonts: браузер обращается к fonts.googleapis.com и fonts.gstatic.com и передаёт технические данные соединения, включая IP-адрес. Это внешние запросы, а не аналитическая интеграция сайта.\n\nСсылки WhatsApp и Telegram открывают внешние сервисы только по вашему действию. На этих сервисах действуют их собственные правила обработки данных. Встроенные видео, карты, социальные виджеты и другие сторонние iframe на сайте не используются."
+            "legal.cookies.section5.body": "Шрифты загружаются с этого же сайта, без обращения к сторонним сервисам.\n\nСсылки WhatsApp и Telegram открывают внешние сервисы только по вашему действию. На этих сервисах действуют их собственные правила обработки данных. Встроенные видео, карты, социальные виджеты и другие сторонние iframe на сайте не используются."
           }
         },
         {
           "language": "lv",
           "fields": {
             "legal.cookies.section5.title": "Trešo pušu pakalpojumi",
-            "legal.cookies.section5.body": "Fonti tiek ielādēti no Google Fonts: pārlūks sazinās ar fonts.googleapis.com un fonts.gstatic.com un nosūta savienojuma tehniskos datus, tostarp IP adresi. Tie ir ārēji pieprasījumi, nevis vietnes analītikas integrācija.\n\nWhatsApp un Telegram saites atver ārējos pakalpojumus tikai pēc jūsu darbības. Šiem pakalpojumiem ir savi datu apstrādes noteikumi. Vietnē netiek izmantoti iegulti video, kartes, sociālo tīklu logrīki vai citi trešo pušu iframe."
+            "legal.cookies.section5.body": "Fonti tiek ielādēti no šīs pašas vietnes, neizmantojot trešo pušu pakalpojumus.\n\nWhatsApp un Telegram saites atver ārējos pakalpojumus tikai pēc jūsu darbības. Šiem pakalpojumiem ir savi datu apstrādes noteikumi. Vietnē netiek izmantoti iegulti video, kartes, sociālo tīklu logrīki vai citi trešo pušu iframe."
           }
         },
         {
           "language": "en",
           "fields": {
             "legal.cookies.section5.title": "Third-party services",
-            "legal.cookies.section5.body": "Fonts are loaded from Google Fonts: your browser contacts fonts.googleapis.com and fonts.gstatic.com and sends technical connection information, including your IP address. These are external requests, not a website analytics integration.\n\nWhatsApp and Telegram links open external services only when you choose to use them. Those services have their own data processing policies. The website uses no embedded videos, maps, social widgets or other third-party iframes."
+            "legal.cookies.section5.body": "Fonts are loaded from this website, without contacting third-party services.\n\nWhatsApp and Telegram links open external services only when you choose to use them. Those services have their own data processing policies. The website uses no embedded videos, maps, social widgets or other third-party iframes."
           }
         }
       ]
@@ -1703,14 +1703,14 @@
           "language": "lv",
           "fields": {
             "legal.cookies.section10.title": "Kontaktinformācija",
-            "legal.cookies.section10.body": "Елена Захарова.\nPašnodarbinātā persona, Latvija."
+            "legal.cookies.section10.body": "Jelena Zaharova.\nPašnodarbinātā persona, Latvija."
           }
         },
         {
           "language": "en",
           "fields": {
             "legal.cookies.section10.title": "Contact details",
-            "legal.cookies.section10.body": "Елена Захарова.\nSelf-employed person (pašnodarbinātā persona), Latvia."
+            "legal.cookies.section10.body": "Jelena Zaharova.\nSelf-employed person (pašnodarbinātā persona), Latvia."
           }
         }
       ]

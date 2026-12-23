@@ -46,7 +46,7 @@ installLocaleRouting(router)
 router.beforeEach(async to=>{
  if(to.meta.admin){
   document.title='Astroolog — управление сайтом'
-  document.querySelectorAll('link[rel=canonical],link[hreflang],[data-page-seo],#breadcrumbs-schema').forEach(el=>el.remove())
+  document.querySelectorAll('link[rel=canonical],link[hreflang],[data-page-seo]').forEach(el=>el.remove())
   document.querySelector('meta[name="robots"]')?.setAttribute('content','noindex, nofollow')
   if(to.path!=='/admin/login' && !adminSession.user && !await loadSession())return '/admin/login'
  }

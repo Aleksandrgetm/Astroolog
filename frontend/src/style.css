@@ -84,7 +84,11 @@ p {
   font-weight:600;
   letter-spacing:2.2px;
   line-height:1.8;
-  color:#88715c
+  color:#7c6652
+}
+h1 .eyebrow {
+  font-family:'Manrope',Arial,sans-serif;
+  margin-bottom:20px
 }
 .section-heading {
   margin-bottom:40px
@@ -220,7 +224,7 @@ p {
   border-block:1px solid var(--line);
   font-size:9px;
   letter-spacing:2px;
-  color:#927a64
+  color:#7d6650
 }
 .values-strip span:nth-child(even) {
   font-size:15px;
@@ -668,7 +672,7 @@ p {
   border-top:1px solid var(--line);
   padding-top:20px;
   font-size:9px;
-  color:#7e7165;
+  color:#74685c;
   gap:15px
 }
 .demo-note {
@@ -781,6 +785,10 @@ p {
 .request-form .v-field {
   border-radius:0;
   font-size:14px
+}
+.request-form .v-field-label {
+  color:#5f554c;
+  opacity:.9
 }
 .request-form .v-label {
   font-size:13px
